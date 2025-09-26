@@ -85,22 +85,6 @@ verifier_fs.verify_transcript(
 )?;
 ```
 
-## Security
-
-- Elliptic Curve: Uses curve25519-dalek with Ristretto group for prime-order group operations
-- Hash Function: SHAKE128 provides 128-bit security for challenge generation
-- Constant-Time: Operations use the `subtle` crate to prevent timing attacks
-- Random Generation: Cryptographically secure randomness via `rand::OsRng`
-- Security Level: 128-bit computational security (not quantum-resistant for soundness)
-
-## Testing
-
-Run tests with:
-
-```bash
-cargo test
-```
-
 ## Additional Examples
 
 ### DLEQ (Discrete Log Equality) Proof
