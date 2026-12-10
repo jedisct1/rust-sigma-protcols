@@ -9,6 +9,7 @@ readme = "README.md"
 categories = ["cryptography"]
 keywords = ["sigma", "protocols", "proofs", "zkproofs"]
 repository = "https://github.com/jedisct1/rust-sigma-proofs"
+include = ["/src/**/*.rs", "/README.md"]
 
 [dependencies]
 curve25519-dalek = "4.1"
